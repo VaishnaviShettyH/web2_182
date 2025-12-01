@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <h1 class="title">Online Application Form</h1>
+
+        <div class="form-container">
+            <form action="submit.php" method="POST">
+
+                <div class="floating-label">
+                    <input type="text" name="name" required>
+                    <label>Full Name</label>
+                </div>
+
+                <div class="floating-label">
+                    <input type="email" name="email" required>
+                    <label>Email Address</label>
+                </div>
+
+                <div class="floating-label">
+                    <input type="text" name="phone" required>
+                    <label>Phone Number</label>
+                </div>
+
+                <div class="floating-label">
+                    <textarea name="address" required></textarea>
+                    <label>Address</label>
+                </div>
+
+                <div class="floating-label">
+                    <select name="course" required>
+                        <option value="" disabled selected>Select Course</option>
+                        <option value="CS">CS</option>
+                        <option value="AI">AI</option>
+                        <option value="EC">EC</option>
+                        <option value="AI & ml">AI & ML</option>
+                    </select>
+                   <br><br>
+
+                <button class="btn-glow" type="submit">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
